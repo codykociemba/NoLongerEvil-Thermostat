@@ -102,7 +102,7 @@ Without their groundbreaking research, open-source contributions, and advocacy f
 
 ### Open Source Commitment
 
-We are committed to transparency and the right-to-repair movement. The firmware images and backend API server code will be open sourced soon, allowing the community to audit, improve, and self-host their own infrastructure.
+We are committed to transparency and the right-to-repair movement. The firmware build scripts are in [firmware/builder](firmware/builder) and the self-hosted server is open source at [NoLongerEvil-SelfHosted](https://github.com/codykociemba/NoLongerEvil-SelfHosted), so the community can audit, improve, and self-host their own infrastructure.
 
 ## References
 
